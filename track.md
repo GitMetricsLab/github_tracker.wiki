@@ -8,3 +8,5 @@ https://github.com/DharshiBalasubramaniyam/ice-cream-parlour-website/issues/1073
 https://github.com/sakeel-103/DFS-BFS-Graph-Travers/pull/526
 
 https://github.com/Vimall03/Alimento/issues/179
+
+https://github.com/iamrahulmahato/master-web-development/issues/699
