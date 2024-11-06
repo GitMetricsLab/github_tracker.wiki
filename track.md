@@ -10,3 +10,5 @@ https://github.com/sakeel-103/DFS-BFS-Graph-Travers/pull/526
 https://github.com/Vimall03/Alimento/issues/179
 
 https://github.com/iamrahulmahato/master-web-development/issues/699
+
+https://github.com/Bitbox-Connect/Bitbox/issues/394
